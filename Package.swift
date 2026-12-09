@@ -4,7 +4,8 @@ import PackageDescription
 let package = Package(
     name: "sherpa-onnx-spm",
     platforms: [
-        .iOS(.v15)
+        .iOS(.v15),
+        .macOS(.v14)
     ],
     products: [
         .library(
@@ -20,13 +21,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "onnxruntime",
-            url: "https://github.com/fdddf/sherpa-onnx-spm/releases/download/1.13.4/onnxruntime.xcframework.zip",
-            checksum: "bd5cb12fc581222d225f144c8ed568fbc4c81b3021e8dd6c60e574ff36815678"
+            url: "https://github.com/fdddf/sherpa-onnx-spm/releases/download/1.13.8/onnxruntime.xcframework.zip",
+            checksum: "dc2ceefa314357543b7a6a309432947600ead338acf6f879ec7da168ede0a7e7"
         ),
         .binaryTarget(
             name: "sherpa_onnx",
-            url: "https://github.com/fdddf/sherpa-onnx-spm/releases/download/1.13.4/sherpa-onnx.xcframework.zip",
-            checksum: "be904ab8da1920bf0964d9c31bcbc97c980bb582040b143a4608ccef4e8cd017"
+            url: "https://github.com/fdddf/sherpa-onnx-spm/releases/download/1.13.8/sherpa-onnx.xcframework.zip",
+            checksum: "d78ecf761ec7c0c0260eeaeb270746812944a9bb04ac89db89eeada9ddcec496"
         ),
     ]
 )
